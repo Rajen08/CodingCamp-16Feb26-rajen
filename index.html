@@ -6,21 +6,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Todo List - Rajen</title>
 
-    CSS External
+    <!--CSS External-->
     <link rel="stylesheet" href="css\style.css">
+
+    <!--Tailwind CSS CDN-->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
 <body>
-    Header Content
-    <Header></Header>
+    <!--Header Content-->
+    <Header>
+        <h1>Todo List</h1>
+    </Header>
 
-    Main Content
-    <main></main>
+    <!--Main Content-->
+    <main>
+        <!--Form Section-->
+        <section>
+            <form>
+                <!--Todo Input-->
+                <input class="border p-2 rounded" type="text" id="todo-input" placeholder="Enter a new todo item">
 
-    Footer Content
+                <!--Date Input-->
+                <input class="border p-2 rounded" type="date" id="todo-date" placeholder="Enter due date">
+            </form>
+            <!--Add Button-->
+            <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded" type="button">Add Todo</button>
+        </section>
+
+        section-form
+    </main>
+
+    <!--Footer Content-->
     <footer></footer>
 
-     Javascript External
+    <!--Javascript External-->
     <script src="js/script.js"></script>
 </body>
 </html>
